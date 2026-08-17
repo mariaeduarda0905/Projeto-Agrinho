@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agro Sustentável | Agronegócio e Sustentabilidade</title>
+<meta name="description" content="Como tecnologia, produção agrícola e sustentabilidade caminham juntas para alimentar o mundo sem esgotar o planeta.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CURSOR / SCAN LINE DECORATIVO -->
+<div class="scan-line" aria-hidden="true"></div>
+
+<!-- CABEÇALHO -->
+<header class="site-header" id="topo">
+  <div class="header-inner">
+    <a href="#topo" class="logo">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20 36C20 36 8 29.5 8 18.5C8 12.7 12.7 8 18.5 8C19.6 8 20.7 8.2 21.7 8.6C22.9 6.1 25.5 4.4 28.4 4.4C32.5 4.4 35.8 7.7 35.8 11.8C35.8 12.9 35.6 13.9 35.2 14.9C35.6 15.9 35.8 17 35.8 18.1C35.8 26 20 36 20 36Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M20 36V17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <path d="M20 24C20 24 14 22.5 14 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="30" cy="12" r="1.6" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="logo-text">
+        <strong>Agro</strong>Sustentável
+      </span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#inicio" class="nav-link active">Início</a>
+      <a href="#producao" class="nav-link">Produção</a>
+      <a href="#sustentabilidade" class="nav-link">Sustentabilidade</a>
+      <a href="#desafios" class="nav-link">Desafios</a>
+      <a href="#solucoes" class="nav-link">Soluções</a>
+      <a href="#contato" class="nav-link nav-cta">Contato</a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="header-progress" id="headerProgress" aria-hidden="true"></div>
+</header>
+
+<main>
+
+  <!-- BANNER PRINCIPAL -->
+  <section class="hero" id="inicio">
+    <div class="hero-media">
+      <img src="images/agrofotovoltaica.jpg" alt="Trabalhadores colhendo hortaliças sob painéis de energia solar em uma lavoura" loading="eager">
+      <div class="hero-overlay"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="eyebrow" data-reveal><span class="eyebrow-dot"></span>Agronegócio &amp; Tecnologia &amp; Sustentabilidade</p>
+      <h1 data-reveal>Produzir mais,<br><span class="text-gradient">preservando o futuro.</span></h1>
+      <p class="hero-lede" data-reveal>
+        O Brasil precisa alimentar o mundo sem esgotar o planeta. Tecnologias como agricultura
+        de precisão, irrigação inteligente e energia renovável mostram que produtividade e
+        preservação podem — e devem — crescer juntas.
+      </p>
+      <div class="hero-actions" data-reveal>
+        <a href="#producao" class="btn btn-primary">Saiba Mais</a>
+        <a href="#solucoes" class="btn btn-ghost">Ver Soluções</a>
+      </div>
+
+      <dl class="hero-stats" data-reveal>
+        <div class="stat">
+          <dt>Participação no PIB</dt>
+          <dd><span class="count-up" data-target="24" data-suffix="%">0%</span></dd>
+        </div>
+        <div class="stat">
+          <dt>Redução de defensivos com precisão</dt>
+          <dd><span class="count-up" data-target="30" data-suffix="%">0%</span></dd>
+        </div>
+        <div class="stat">
+          <dt>Economia de água na irrigação inteligente</dt>
+          <dd><span class="count-up" data-target="40" data-suffix="%">0%</span></dd>
+        </div>
+      </dl>
+    </div>
+
+    <a href="#producao" class="scroll-cue" aria-label="Rolar para a próxima seção">
+      <span>Explorar</span>
+      <svg width="14" height="20" viewBox="0 0 14 20" fill="none"><path d="M7 1V19M7 19L1 13M7 19L13 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </section>
+
+  <!-- SEÇÃO 1 – PRODUÇÃO AGRÍCOLA -->
+  <section class="section section-producao" id="producao">
+    <div class="section-inner grid-split">
+      <div class="split-text" data-reveal>
+        <p class="section-eyebrow">01 — Produção</p>
+        <h2>O motor da economia brasileira</h2>
+        <p>
+          O agronegócio é um dos pilares da economia do Brasil, reunindo produção agrícola,
+          pecuária, indústria de alimentos, logística e exportação. Ele gera empregos diretos
+          e indiretos em praticamente todas as regiões do país e é responsável por parcela
+          expressiva das exportações brasileiras — a principal fonte de entrada de divisas
+          estrangeiras na economia nacional.
+        </p>
+        <p>
+          Além do peso econômico, o setor carrega uma responsabilidade estratégica: o Brasil
+          está entre os maiores produtores mundiais de soja, milho, carne bovina, café e
+          açúcar, o que o coloca no centro da segurança alimentar global. Produzir mais, com
+          menos desperdício, deixou de ser diferencial — é condição para o setor continuar
+          competitivo nas próximas décadas.
+        </p>
+
+        <div class="tech-tags">
+          <span class="tech-tag">GPS</span>
+          <span class="tech-tag">Drones</span>
+          <span class="tech-tag">Irrigação</span>
+          <span class="tech-tag">Máquinas autônomas</span>
+        </div>
+
+        <a href="#solucoes" class="btn btn-outline">Ver Tecnologias</a>
+      </div>
+
+      <div class="split-media" data-reveal>
+        <figure class="media-frame">
+          <img src="images/soja-fileiras.jpg" alt="Extensa lavoura de soja em fileiras organizadas" loading="lazy">
+          <figcaption>Lavoura de soja — um dos principais produtos de exportação do agronegócio brasileiro</figcaption>
+        </figure>
+        <div class="media-chip chip-top">
+          <span class="chip-icon">📈</span>
+          <div>
+            <strong>Exportações</strong>
+            <small>Principal fonte de divisas do país</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-inner">
+      <div class="mini-gallery" data-reveal>
+        <figure>
+          <img src="images/colheitadeira.jpg" alt="Colheitadeira operando em campo de trigo dourado" loading="lazy">
+          <figcaption>Mecanização — máquinas de última geração ampliam escala e reduzem perdas na colheita</figcaption>
+        </figure>
+        <figure>
+          <img src="images/irrigacao-aspersao.jpg" alt="Sistema de irrigação por aspersão molhando uma plantação em fileiras" loading="lazy">
+          <figcaption>Irrigação por aspersão — distribuição controlada de água para cada fileira de cultivo</figcaption>
+        </figure>
+        <figure>
+          <img src="images/drone-mapeamento-ia.jpg" alt="Agricultor analisando mapa de calor da lavoura em tablet enquanto opera um drone" loading="lazy">
+          <figcaption>Mapeamento aéreo — drones geram mapas de calor que orientam decisões em tempo real</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 2 – SUSTENTABILIDADE -->
+  <section class="section section-sustentabilidade" id="sustentabilidade">
+    <div class="section-inner">
+      <p class="section-eyebrow section-eyebrow-light">02 — Sustentabilidade</p>
+      <h2 class="section-title-light" data-reveal>Produzir sem esgotar o que sustenta a produção</h2>
+      <p class="section-intro" data-reveal>
+        Sustentabilidade no campo é equilibrar três frentes ao mesmo tempo: manter a
+        produtividade e a rentabilidade (econômico), reduzir os impactos sobre a natureza
+        (ambiental) e garantir boas condições de trabalho e qualidade de vida a produtores
+        e trabalhadores rurais (social).
+      </p>
+
+      <div class="cards-grid" data-reveal>
+        <article class="glass-card">
+          <div class="card-media">
+            <img src="images/plantio-aereo.jpg" alt="Vista aérea de trabalhador caminhando entre fileiras de couve e alface" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-index">Práticas ecológicas</span>
+            <h3>Rotação e plantio direto</h3>
+            <p>Rotação de culturas, plantio direto e recuperação de áreas degradadas mantêm a produtividade sem abrir novas fronteiras agrícolas.</p>
+          </div>
+        </article>
+
+        <article class="glass-card">
+          <div class="card-media">
+            <img src="images/solo-maos.jpg" alt="Mãos segurando um punhado de terra fértil sobre um canteiro" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-index">Conservação do solo</span>
+            <h3>Solo vivo, colheita futura</h3>
+            <p>Cobertura vegetal, manejo racional de fertilizantes e defensivos e conservação da água protegem a fertilidade do solo por gerações.</p>
+          </div>
+        </article>
+
+        <article class="glass-card">
+          <div class="card-media">
+            <img src="images/energia-renovavel.jpg" alt="Painéis solares e turbinas eólicas em um campo verde sob o sol" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-index">Energias limpas</span>
+            <h3>Sol, vento e biogás</h3>
+            <p>Energia solar, eólica, biogás e biomassa reduzem a dependência de combustíveis fósseis e aproveitam resíduos agrícolas.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="cta-row" data-reveal>
+        <a href="#solucoes" class="btn btn-primary">Saiba Mais</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 3 – DESAFIOS AMBIENTAIS -->
+  <section class="section section-desafios" id="desafios">
+    <div class="section-inner">
+      <p class="section-eyebrow">03 — Desafios</p>
+      <h2 data-reveal>O que ainda pressiona o campo</h2>
+      <p class="section-intro" data-reveal>
+        Expandir a produção sem planejamento tem custos reais. Três desafios concentram a
+        maior parte da pressão ambiental do setor agropecuário hoje.
+      </p>
+
+      <div class="desafios-grid" data-reveal>
+        <article class="desafio-card">
+          <div class="desafio-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 6C15 12 10 20 10 28C10 35.7 16.3 42 24 42C31.7 42 38 35.7 38 28C38 20 33 12 24 6Z" stroke="currentColor" stroke-width="2"/><path d="M24 42V22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Desmatamento</h3>
+          <p>Quando a expansão agrícola avança de forma inadequada sobre áreas nativas, provoca perda de biodiversidade, erosão do solo, alteração do regime de chuvas e aumento das emissões de carbono.</p>
+          <div class="desafio-bar"><span style="--w:78%"></span></div>
+        </article>
+
+        <article class="desafio-card">
+          <div class="desafio-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 4C24 4 12 20 12 29C12 35.6 17.4 41 24 41C30.6 41 36 35.6 36 29C36 20 24 4 24 4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Uso da água</h3>
+          <p>A agricultura está entre as atividades que mais consomem água doce. Evitar desperdício, proteger nascentes e adotar irrigação eficiente é essencial para garantir o recurso às próximas gerações.</p>
+          <div class="desafio-bar"><span style="--w:65%"></span></div>
+        </article>
+
+        <article class="desafio-card">
+          <div class="desafio-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="10" stroke="currentColor" stroke-width="2"/><path d="M24 4V10M24 38V44M44 24H38M10 24H4M37.8 10.2L33.5 14.5M14.5 33.5L10.2 37.8M37.8 37.8L33.5 33.5M14.5 14.5L10.2 10.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Emissão de carbono</h3>
+          <p>Máquinas movidas a combustíveis fósseis, criação de gado e queimadas contribuem para os gases de efeito estufa. Plantio direto e integração lavoura-pecuária-floresta ajudam a reverter o quadro.</p>
+          <div class="desafio-bar"><span style="--w:82%"></span></div>
+        </article>
+      </div>
+
+      <div class="cta-row" data-reveal>
+        <a href="#solucoes" class="btn btn-primary">Conheça as Soluções</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 4 – SOLUÇÕES E FUTURO -->
+  <section class="section section-solucoes" id="solucoes">
+    <div class="section-inner">
+      <p class="section-eyebrow section-eyebrow-light">04 — Soluções e futuro</p>
+      <h2 class="section-title-light" data-reveal>Tecnologia a favor da preservação</h2>
+      <p class="section-intro section-intro-light" data-reveal>
+        A boa notícia: as ferramentas para equilibrar produção e preservação já existem
+        e estão cada vez mais acessíveis ao produtor rural.
+      </p>
+
+      <div class="solucoes-showcase">
+        <div class="solucao-feature" data-reveal>
+          <img src="images/drone-pulverizacao.jpg" alt="Drone agrícola de alta tecnologia sobrevoando e pulverizando uma lavoura verde" loading="lazy">
+          <div class="solucao-feature-text">
+            <h3>Agricultura regenerativa</h3>
+            <p>Recupera solos e pastagens degradados, aumentando a produtividade sem a necessidade de abrir novas áreas — e ainda ajuda a sequestrar carbono no solo.</p>
+          </div>
+        </div>
+
+        <div class="solucao-feature reverse" data-reveal>
+          <img src="images/drone-mapeamento-ia.jpg" alt="Produtor rural usando tablet com inteligência artificial para mapear a lavoura via drone" loading="lazy">
+          <div class="solucao-feature-text">
+            <h3>Inteligência artificial &amp; drones</h3>
+            <p>Sensores, imagens de satélite e softwares de IA identificam pragas, falhas e necessidades hídricas com precisão, permitindo aplicar insumos apenas onde — e quando — são necessários.</p>
+          </div>
+        </div>
+
+        <div class="solucao-feature" data-reveal>
+          <img src="images/horta-paineis-solares.jpg" alt="Fileiras de repolho crescendo à frente de um telhado coberto por painéis solares" loading="lazy">
+          <div class="solucao-feature-text">
+            <h3>Energia renovável no campo</h3>
+            <p>Sistemas agrofotovoltaicos combinam cultivo e geração de energia solar na mesma área, reduzindo emissões e diversificando a renda do produtor.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="future-grid" data-reveal>
+        <div class="future-item">
+          <span class="future-num">+</span>
+          <p>Integração lavoura-pecuária-floresta combina atividades produtivas na mesma área</p>
+        </div>
+        <div class="future-item">
+          <span class="future-num">+</span>
+          <p>Cumprimento da legislação ambiental protege APPs e reservas legais</p>
+        </div>
+        <div class="future-item">
+          <span class="future-num">+</span>
+          <p>Recuperação de pastagens eleva a produtividade sem desmatar</p>
+        </div>
+      </div>
+
+      <div class="cta-row" data-reveal>
+        <a href="#contato" class="btn btn-primary">Saiba Mais</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 5 – CONTATO -->
+  <section class="section section-contato" id="contato">
+    <div class="section-inner grid-split">
+      <div class="split-text" data-reveal>
+        <p class="section-eyebrow">05 — Contato</p>
+        <h2>Vamos conversar sobre o futuro do campo</h2>
+        <p>
+          Tem dúvidas, sugestões ou quer trocar ideias sobre agronegócio e sustentabilidade?
+          Preencha o formulário ao lado e retornaremos assim que possível.
+        </p>
+        <ul class="contact-meta">
+          <li><span>📍</span> Projeto acadêmico — Agronegócio &amp; Sustentabilidade</li>
+          <li><span>✉️</span> contato@agrosustentavel.com.br</li>
+        </ul>
+      </div>
+
+      <form class="contact-form" id="contactForm" data-reveal novalidate>
+        <div class="form-row">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+          <span class="field-error" data-error-for="nome"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="voce@email.com" required>
+          <span class="field-error" data-error-for="email"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+          <span class="field-error" data-error-for="mensagem"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-submit">
+          <span class="btn-label">Enviar</span>
+          <span class="btn-loading" aria-hidden="true"></span>
+        </button>
+
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- RODAPÉ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="logo-text"><strong>Agro</strong>Sustentável</span>
+      <p>Produzir mais, preservando o futuro.</p>
+    </div>
+
+    <div class="footer-links">
+      <div class="footer-col">
+        <h4>Fontes</h4>
+        <ul>
+          <li>Pesquisa sobre agronegócio e sustentabilidade</li>
+          <li>Práticas de conservação do solo e da água</li>
+          <li>Tecnologias sustentáveis no campo</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Integrantes</h4>
+        <ul>
+          <li>Nome do integrante 1</li>
+          <li>Nome do integrante 2</li>
+          <li>Nome do integrante 3</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Escola</h4>
+        <ul>
+          <li>Nome da instituição de ensino</li>
+          <li>Disciplina / Componente curricular</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Redes Sociais</h4>
+        <ul class="footer-social">
+          <li><a href="#" aria-label="Instagram">Instagram</a></li>
+          <li><a href="#" aria-label="YouTube">YouTube</a></li>
+          <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 | Agronegócio e Sustentabilidade</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 13V3M8 3L3 8M8 3L13 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
